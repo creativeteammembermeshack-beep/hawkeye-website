@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111914">
+  <meta name="description" content="Discover JOFIT Gym Center in Trademore, Lugbe, Abuja. Explore fitness training, coaching, aerobics and wellness options, check opening hours and contact the team on WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="JOFIT Gym Center | Train With Purpose">
+  <meta property="og:description" content="Your fitness community in Trademore, Lugbe, Abuja. Find your rhythm, build consistency and keep progressing with JOFIT.">
+  <meta property="og:locale" content="en_NG">
+  <title>JOFIT Gym Center | Fitness & Wellness in Lugbe, Abuja</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#111914;--dark:#17231b;--dark2:#202f24;--lime:#c9f36a;--lime2:#e4ffad;--paper:#f5f7f1;--white:#fff;--muted:#66736a;--line:#e2e9de;--gold:#e9c76b;--shadow:0 22px 60px rgba(20,35,24,.11);--radius:24px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:92px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .wrap{width:min(1160px,calc(100% - 44px));margin-inline:auto}
+    .concept-bar{background:#fff3d5;color:#73561e;text-align:center;padding:9px 16px;font-size:10px;letter-spacing:1.35px;font-weight:800;text-transform:uppercase}
+    .site-header{position:sticky;top:0;z-index:20;background:rgba(245,247,241,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(226,233,222,.9)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .brand{display:flex;align-items:center;gap:10px;font-family:"Space Grotesk",sans-serif;font-size:20px;font-weight:700;letter-spacing:-1px;white-space:nowrap}
+    .brand-mark{width:40px;height:40px;border-radius:13px;background:var(--lime);display:grid;place-items:center;color:var(--ink)}
+    .brand-mark svg{width:25px;height:25px}
+    .brand-sub{display:block;font-family:"DM Sans",sans-serif;font-size:9px;letter-spacing:2.1px;font-weight:800;color:#78847a;margin-top:1px}
+    .nav-links{display:flex;align-items:center;gap:28px;color:#59665d;font-size:12px;font-weight:800}
+    .nav-links a{transition:color .2s}
+    .nav-links a:hover{color:#6b922c}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;padding:15px 21px;background:var(--lime);color:var(--ink);font-size:11px;font-weight:900;letter-spacing:.35px;transition:transform .2s,background .2s;cursor:pointer}
+    .nav-cta:hover,.btn:hover{transform:translateY(-2px);background:var(--lime2)}
+    .btn-dark{background:var(--dark);color:white}
+    .btn-dark:hover{background:#2a3b2e}
+    .menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:12px;width:44px;height:44px;color:var(--ink);cursor:pointer}
+    .hero{background:var(--dark);color:white;overflow:hidden;position:relative}
+    .hero:before{content:"";position:absolute;width:640px;height:640px;border:1px solid rgba(201,243,106,.13);border-radius:50%;right:-150px;top:-290px;box-shadow:0 0 0 55px rgba(201,243,106,.035),0 0 0 110px rgba(201,243,106,.025)}
+    .hero-inner{min-height:620px;display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center;padding:70px 0 76px;position:relative;z-index:1}
+    .eyebrow{display:flex;align-items:center;gap:10px;color:#86a94b;font-size:10px;font-weight:900;letter-spacing:2.2px;text-transform:uppercase}
+    .eyebrow:before{content:"";width:26px;height:2px;background:var(--lime)}
+    .hero h1{font-family:"Space Grotesk",sans-serif;font-size:clamp(48px,6.2vw,82px);line-height:.94;letter-spacing:-5.5px;margin:23px 0 22px;max-width:650px}
+    .hero h1 span{color:var(--lime)}
+    .hero-copy{max-width:510px;color:#c0cbc1;font-size:15px;line-height:1.85}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}
+    .hero .btn-outline{border:1px solid rgba(255,255,255,.25);color:white;background:transparent}
+    .hero .btn-outline:hover{background:rgba(255,255,255,.08)}
+    .hero-meta{display:flex;gap:25px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14)}
+    .meta-item{display:flex;align-items:center;gap:10px;color:#c4cec5;font-size:11px}
+    .meta-icon{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:rgba(201,243,106,.13);color:var(--lime)}
+    .meta-item strong{display:block;color:white;font-size:12px;margin-bottom:2px}
+    .hero-art{height:455px;position:relative;border-radius:30px;background:radial-gradient(circle at 48% 38%,rgba(201,243,106,.25),transparent 34%),linear-gradient(145deg,#34483a,#111914 74%);overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 80px rgba(0,0,0,.25)}
+    .hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.18);border-radius:50%;width:310px;height:310px;left:50%;top:43%;transform:translate(-50%,-50%);box-shadow:0 0 0 36px rgba(255,255,255,.035),0 0 0 72px rgba(255,255,255,.025)}
+    .hero-art:after{width:205px;height:205px;border-color:rgba(201,243,106,.35);box-shadow:none}
+    .art-label{position:absolute;top:24px;left:25px;z-index:3;font-size:9px;letter-spacing:2px;font-weight:900;color:var(--lime)}
+    .athlete{position:absolute;width:190px;height:310px;left:50%;top:48%;transform:translate(-50%,-50%);z-index:2}
+    .athlete .head{position:absolute;width:57px;height:66px;background:#0d1510;border-radius:48% 48% 45% 45%;left:67px;top:0;box-shadow:inset -8px -4px 0 rgba(255,255,255,.04)}
+    .athlete .neck{position:absolute;width:30px;height:32px;background:#0d1510;left:80px;top:52px}
+    .athlete .body{position:absolute;left:38px;top:75px;width:114px;height:142px;background:linear-gradient(120deg,#101a13,#080d0a);clip-path:polygon(24% 0,76% 0,100% 100%,0 100%)}
+    .athlete .arm{position:absolute;top:83px;width:28px;height:151px;border-radius:30px;background:#0d1510;transform-origin:top center}
+    .athlete .arm.left{left:35px;transform:rotate(17deg)}
+    .athlete .arm.right{right:34px;transform:rotate(-17deg)}
+    .athlete .leg{position:absolute;top:202px;width:40px;height:108px;border-radius:20px 20px 8px 8px;background:#0b120d}
+    .athlete .leg.left{left:55px;transform:rotate(4deg)}
+    .athlete .leg.right{right:55px;transform:rotate(-4deg)}
+    .orbit-tag{position:absolute;z-index:4;background:var(--lime);color:var(--ink);padding:12px 16px;border-radius:14px;font-size:10px;font-weight:900;letter-spacing:.8px;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+    .orbit-tag.one{right:22px;top:116px;transform:rotate(4deg)}
+    .orbit-tag.two{left:18px;bottom:115px;background:#fff;color:var(--ink);transform:rotate(-4deg)}
+    .art-bottom{position:absolute;z-index:4;left:25px;right:25px;bottom:23px;display:flex;justify-content:space-between;align-items:end;border-top:1px solid rgba(255,255,255,.18);padding-top:17px}
+    .art-bottom b{display:block;font-family:"Space Grotesk",sans-serif;font-size:19px;letter-spacing:-.7px}
+    .art-bottom small{color:#b9c5bb;font-size:9px;letter-spacing:1.4px}
+    .art-bottom span{color:var(--lime);font-size:10px;font-weight:900;letter-spacing:1px}
+    .ticker{background:var(--lime);padding:17px 0;overflow:hidden}
+    .ticker-inner{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:10px;font-weight:900;letter-spacing:1.4px;text-transform:uppercase}
+    .ticker span{white-space:nowrap}
+    section{padding:92px 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:34px}
+    .section-head h2{font-family:"Space Grotesk",sans-serif;font-size:clamp(36px,4.5vw,56px);line-height:.99;letter-spacing:-3px;margin:15px 0 0}
+    .section-head p{max-width:430px;color:var(--muted);font-size:14px;line-height:1.8;margin:0}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .service-card{background:white;border:1px solid var(--line);border-radius:20px;padding:26px;min-height:245px;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+    .service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .service-top{display:flex;justify-content:space-between;align-items:center}
+    .service-icon{width:49px;height:49px;border-radius:15px;background:#eff7df;color:#5e8527;display:grid;place-items:center}
+    .service-num{font-size:10px;font-weight:900;letter-spacing:1.5px;color:#9aa69b}
+    .service-card h3{font-family:"Space Grotesk",sans-serif;font-size:22px;letter-spacing:-.8px;margin:30px 0 10px}
+    .service-card p{font-size:13px;line-height:1.75;color:var(--muted);margin:0}
+    .service-note{margin-top:18px;padding:13px 16px;border-left:3px solid var(--lime);background:#edf4e4;color:#53614f;font-size:11px;line-height:1.6}
+    .dark-section{background:var(--dark);color:white;position:relative;overflow:hidden}
+    .dark-section:after{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(201,243,106,.1);border-radius:50%;right:-180px;bottom:-260px;box-shadow:0 0 0 55px rgba(201,243,106,.025),0 0 0 110px rgba(201,243,106,.02)}
+    .dark-section .section-head p{color:#b7c3b9}
+    .dark-section .eyebrow{color:var(--lime)}
+    .difference{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center;position:relative;z-index:1}
+    .rating-panel{background:linear-gradient(145deg,#304234,#1c2a20);border:1px solid rgba(255,255,255,.13);border-radius:26px;padding:34px;min-height:330px;display:flex;flex-direction:column;justify-content:space-between}
+    .rating-top{display:flex;align-items:center;gap:12px;color:var(--lime);font-size:11px;font-weight:900;letter-spacing:1.5px}
+    .rating-number{font-family:"Space Grotesk",sans-serif;font-size:76px;letter-spacing:-6px;line-height:1;margin:28px 0 7px}
+    .stars{color:var(--lime);letter-spacing:5px;font-size:19px}
+    .rating-panel p{color:#c0ccc2;font-size:13px;line-height:1.7;max-width:320px}
+    .rating-foot{border-top:1px solid rgba(255,255,255,.16);padding-top:17px;display:flex;justify-content:space-between;color:#b5c1b7;font-size:10px}
+    .benefits{display:grid;grid-template-columns:1fr 1fr;gap:24px 27px}
+    .benefit{display:flex;gap:14px}
+    .benefit-icon{flex:0 0 38px;width:38px;height:38px;border-radius:12px;background:rgba(201,243,106,.13);color:var(--lime);display:grid;place-items:center}
+    .benefit h3{font-family:"Space Grotesk",sans-serif;font-size:17px;margin:2px 0 7px;letter-spacing:-.4px}
+    .benefit p{color:#b7c3b9;font-size:12px;line-height:1.7;margin:0}
+    .reviews-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+    .review-card{background:white;border:1px solid var(--line);border-radius:20px;padding:28px}
+    .review-stars{color:#789f34;letter-spacing:4px;font-size:14px}
+    .review-card blockquote{font-family:"Space Grotesk",sans-serif;font-size:22px;line-height:1.35;letter-spacing:-.7px;margin:22px 0}
+    .review-card p{color:var(--muted);font-size:12px;line-height:1.7;margin:0}
+    .review-source{display:flex;align-items:center;gap:10px;margin-top:22px;padding-top:17px;border-top:1px solid var(--line);font-size:10px;font-weight:900;letter-spacing:1px;text-transform:uppercase}
+    .review-dot{width:9px;height:9px;border-radius:50%;background:var(--lime)}
+    .visit-section{background:#edf2e8}
+    .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+    .visit-copy h2{font-family:"Space Grotesk",sans-serif;font-size:clamp(42px,5vw,62px);line-height:.96;letter-spacing:-3.7px;margin:16px 0}
+    .visit-copy>p{max-width:440px;color:var(--muted);font-size:14px;line-height:1.8}
+    .visit-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:25px}
+    .contact-card{background:white;border:1px solid var(--line);border-radius:22px;padding:27px;box-shadow:0 12px 40px rgba(20,35,24,.06)}
+    .contact-row{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:17px 0;border-bottom:1px solid var(--line);font-size:12px}
+    .contact-row:first-child{padding-top:0}
+    .contact-row:last-of-type{border-bottom:0}
+    .contact-label{font-size:9px;font-weight:900;letter-spacing:1.4px;color:#8a978d}
+    .contact-value{font-weight:700;line-height:1.6}
+    .contact-value a{color:#5f852b;text-decoration:underline;text-underline-offset:3px}
+    .hours-box{margin-top:15px;padding:19px;border-radius:15px;background:#f4f7f0}
+    .hours-title{font-size:10px;font-weight:900;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:12px}
+    .hours-row{display:flex;justify-content:space-between;gap:15px;padding:7px 0;font-size:11px;color:#5f6c62}
+    .hours-row strong{color:var(--ink);text-align:right}
+    .hours-note{font-size:10px;color:#89958b;line-height:1.6;margin:12px 0 0}
+    .map-frame{margin-top:17px;border:0;width:100%;height:190px;border-radius:15px;display:block;background:#e6ece2}
+    .faq-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    details{background:white;border:1px solid var(--line);border-radius:15px;padding:18px 20px}
+    summary{font-size:12px;font-weight:900;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+    summary::-webkit-details-marker{display:none}
+    summary:after{content:"+";font-size:18px;color:#739c32;line-height:12px}
+    details[open] summary:after{content:"−"}
+    details p{font-size:12px;line-height:1.75;color:var(--muted);margin:14px 0 0}
+    footer{background:#101712;color:#c6d0c7;padding:31px 0}
+    .footer-inner{display:flex;justify-content:space-between;gap:25px;align-items:center}
+    .footer-brand{font-family:"Space Grotesk",sans-serif;font-size:15px;font-weight:700;color:white}
+    .footer-brand span{color:var(--lime)}
+    .footer-copy{font-size:10px;color:#9eaaa0;line-height:1.7;text-align:right}
+    .floating-wa{position:fixed;right:20px;bottom:20px;z-index:30;width:56px;height:56px;border-radius:50%;background:var(--lime);color:var(--ink);display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.2);transition:transform .2s}
+    .floating-wa:hover{transform:translateY(-4px) scale(1.03)}
+    .floating-wa svg{width:25px;height:25px}
+    .fine-print{font-size:10px;color:#89958b;line-height:1.7;margin-top:20px}
+    @media(max-width:900px){
+      .hero-inner{grid-template-columns:1fr 1fr;gap:25px}.hero h1{font-size:clamp(46px,6vw,66px)}
+      .difference{gap:30px}.contact-row{grid-template-columns:105px 1fr}
+    }
+    @media(max-width:700px){
+      .wrap{width:min(100% - 32px,560px)}.nav{height:70px}.nav-links{display:none;position:absolute;left:16px;right:16px;top:70px;background:white;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:0}
+      .nav-links.open{display:flex}.nav-links a{padding:13px 5px;border-bottom:1px solid var(--line)}.nav-links a:last-child{border:0}
+      .nav-cta{display:none}.menu-toggle{display:grid;place-items:center}
+      .hero-inner{grid-template-columns:1fr;padding:52px 0 55px;gap:35px}.hero h1{font-size:clamp(47px,13vw,70px);letter-spacing:-3.8px}.hero-copy{font-size:14px}
+      .hero-art{height:380px}.hero-meta{gap:15px}.ticker-inner{justify-content:flex-start;gap:24px;white-space:nowrap}
+      section{padding:68px 0}.section-head{display:block}.section-head p{margin-top:16px}
+      .services-grid{grid-template-columns:1fr}.service-card{min-height:210px}
+      .difference{grid-template-columns:1fr}.rating-panel{min-height:280px}.benefits{gap:22px 16px}
+      .reviews-grid,.visit-grid,.faq-list{grid-template-columns:1fr}.visit-grid{gap:28px}
+      .contact-card{padding:21px}.contact-row{grid-template-columns:105px 1fr}
+      .footer-inner{display:block}.footer-copy{text-align:left;margin-top:12px}
+    }
+    @media(max-width:390px){.hero-actions .btn{width:100%}.hero-art{height:340px}.benefits{grid-template-columns:1fr}.contact-row{grid-template-columns:1fr;gap:5px}.hours-row{font-size:10px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"HealthClub",
+    "name":"JOFIT GYM CENTER",
+    "telephone":"+2348135757564",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"Voice of Nigeria, 67 Imo Road, Trademore Phase 2, Lugbe",
+      "addressLocality":"Abuja",
+      "addressRegion":"Federal Capital Territory",
+      "postalCode":"900107",
+      "addressCountry":"NG"
+    },
+    "openingHoursSpecification":[
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Friday"],"opens":"06:00","closes":"09:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Friday"],"opens":"18:00","closes":"21:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"06:00","closes":"09:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"19:00","closes":"20:30"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"07:00","closes":"09:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"18:00","closes":"20:00"}
+    ],
+    "aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"133"}
+  }
+  </script>
+</head>
+<body>
+  <div class="concept-bar">Unofficial website concept · Prepared for presentation only</div>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="JOFIT Gym Center home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M5 12v8M9 9v14M23 9v14M27 12v8M9 16h14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+        </span>
+        <span>JOFIT<span class="brand-sub">GYM CENTER</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">ABOUT</a><a href="#training">TRAINING</a><a href="#community">COMMUNITY</a><a href="#visit">FIND US</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/2348135757564?text=Hello%20JOFIT%2C%20I%27d%20like%20to%20ask%20about%20membership.">ASK ABOUT MEMBERSHIP <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div>
+          <div class="eyebrow">YOUR FITNESS COMMUNITY IN LUGBE</div>
+          <h1 id="hero-title">SHOW UP.<br><span>GET STRONGER.</span><br>STAY YOU.</h1>
+          <p class="hero-copy">Progress starts with showing up. Find your rhythm, build consistency and keep moving towards your goals with the JOFIT community in Trademore, Lugbe.</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://wa.me/2348135757564?text=Hello%20JOFIT%2C%20I%27d%20like%20to%20know%20more%20about%20joining.">ENQUIRE ABOUT MEMBERSHIP <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline" href="#training">EXPLORE JOFIT <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-meta">
+            <div class="meta-item"><span class="meta-icon">⌖</span><span><strong>Trademore, Lugbe</strong>Abuja, FCT</span></div>
+            <div class="meta-item"><span class="meta-icon">★</span><span><strong>5.0 Google rating</strong>133 public reviews</span></div>
+          </div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Abstract fitness illustration representing strength, movement and progress">
+          <div class="art-label">MOVE WITH PURPOSE / 01</div>
+          <div class="athlete" aria-hidden="true">
+            <div class="head"></div><div class="neck"></div><div class="body"></div>
+            <div class="arm left"></div><div class="arm right"></div><div class="leg left"></div><div class="leg right"></div>
+          </div>
+          <div class="orbit-tag one">CONSISTENCY OVER PERFECTION</div>
+          <div class="orbit-tag two">YOUR PACE. YOUR PROGRESS.</div>
+          <div class="art-bottom"><div><b>Stronger together.</b><small>JOFIT GYM CENTER · ABUJA</small></div><span>KEEP GOING ↗</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="JOFIT values">
+      <div class="wrap ticker-inner"><span>✳ MOVE WITH PURPOSE</span><span>✳ BUILD CONSISTENCY</span><span>✳ FIND YOUR COMMUNITY</span><span>✳ KEEP PROGRESSING</span></div>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="eyebrow">MORE THAN A WORKOUT</div><h2>YOUR GOALS.<br>YOUR PACE.</h2></div>
+          <p>Good training is about more than showing up. It is about having guidance, staying motivated and finding an environment that helps you keep going—one session at a time.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-top"><span class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 8v8M9 5v14M15 5v14M19 8v8M9 12h6"/></svg></span><span class="service-num">01 / GUIDANCE</span></div>
+            <h3>Training with direction</h3>
+            <p>Member feedback highlights attentive coaching and workout routines that keep changing. Ask the team about the training approach that best fits your goals.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-top"><span class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M5.6 5.6l2.1 2.1M3 12h3M18 12h3M16.3 7.7l2.1-2.1M8 14a4 4 0 1 0 8 0c0-2-4-7-4-7s-4 5-4 7Z"/><path d="M7 20h10"/></svg></span><span class="service-num">02 / MOVEMENT</span></div>
+            <h3>More ways to move</h3>
+            <p>Public member feedback mentions aerobics and water aerobics. Public listings also associate JOFIT with group movement and yoga-related fitness.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-top"><span class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.5-8 11-8 11Z"/><path d="M8 12h8M12 8v8"/></svg></span><span class="service-num">03 / COMMUNITY</span></div>
+            <h3>A supportive atmosphere</h3>
+            <p>Members describe a motivating environment, friendly staff and a community that encourages consistency and progress.</p>
+          </article>
+        </div>
+        <div class="service-note">Class names, availability and session times can change. Contact JOFIT directly to confirm the current programme before visiting.</div>
+      </div>
+    </section>
+
+    <section class="dark-section" id="training">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="eyebrow">THE JOFIT EXPERIENCE</div><h2>BUILT AROUND<br>PEOPLE.</h2></div>
+          <p>What stands out in publicly available member feedback is the personal attention, varied routines and encouraging atmosphere. The final website can be updated with approved gym photos, confirmed programmes and the team's own story.</p>
+        </div>
+        <div class="difference">
+          <div class="rating-panel">
+            <div class="rating-top"><span>✦</span> MEMBER FEEDBACK</div>
+            <div><div class="rating-number">5.0<span style="font-size:25px;letter-spacing:0;color:var(--lime)"> / 5</span></div><div class="stars">★★★★★</div><p>JOFIT's public Google listing currently shows a 5.0 rating from 133 reviews.</p></div>
+            <div class="rating-foot"><span>GOOGLE BUSINESS LISTING</span><span>VIEW LOCATION ↗</span></div>
+          </div>
+          <div class="benefits" id="community">
+            <div class="benefit"><span class="benefit-icon">✓</span><div><h3>Personal guidance</h3><p>Reviewers appreciate coaching that pays attention to individual needs and goals.</p></div></div>
+            <div class="benefit"><span class="benefit-icon">↗</span><div><h3>Changing routines</h3><p>Members mention detailed workout routines that keep sessions interesting.</p></div></div>
+            <div class="benefit"><span class="benefit-icon">✳</span><div><h3>Positive energy</h3><p>Feedback describes a friendly, motivating environment and supportive people.</p></div></div>
+            <div class="benefit"><span class="benefit-icon">◎</span><div><h3>Room to progress</h3><p>Build a steady routine and ask the team about sessions suited to your level.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="eyebrow">REAL MEMBER FEEDBACK</div><h2>GOOD ENERGY.<br>REAL PROGRESS.</h2></div>
+          <p>These short excerpts reflect feedback published publicly by JOFIT members. The gym can replace or expand them with testimonials it has approved for its website.</p>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote>“Being a Jofit member makes working out interesting.”</blockquote>
+            <p>A member also highlighted detailed routines that are regularly changed to keep training engaging.</p>
+            <div class="review-source"><span class="review-dot"></span> PUBLIC GOOGLE REVIEW</div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote>A community that makes it easier to keep showing up.</blockquote>
+            <p>Public feedback also praises the encouraging atmosphere, attentive coaching and support members receive during their fitness journey.</p>
+            <div class="review-source"><span class="review-dot"></span> MEMBER FEEDBACK SUMMARY</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-section" id="visit">
+      <div class="wrap visit-grid">
+        <div class="visit-copy">
+          <div class="eyebrow">YOUR NEXT SESSION STARTS HERE</div>
+          <h2>LET'S GET<br>MOVING.</h2>
+          <p>Want to know about membership, available sessions or what to expect on your first visit? Speak with the JOFIT team directly and get the information you need.</p>
+          <div class="visit-actions">
+            <a class="btn btn-dark" href="https://wa.me/2348135757564?text=Hello%20JOFIT%2C%20I%27d%20like%20to%20ask%20about%20membership%20and%20your%20current%20sessions.">CHAT WITH JOFIT ↗</a>
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=JOFIT+GYM+CENTER+67+Imo+Road+Trademore+Lugbe+Abuja">GET DIRECTIONS ↗</a>
+          </div>
+          <p class="fine-print">Membership prices and current class availability are not published here. Contact the gym for the latest details.</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-row"><span class="contact-label">LOCATION</span><span class="contact-value">Voice of Nigeria, 67 Imo Road, Trademore Phase 2, Lugbe 900107, Abuja, FCT</span></div>
+          <div class="contact-row"><span class="contact-label">PHONE / WHATSAPP</span><span class="contact-value"><a href="tel:+2348135757564">+234 813 575 7564</a></span></div>
+          <div class="contact-row"><span class="contact-label">ENQUIRIES</span><span class="contact-value"><a href="https://wa.me/2348135757564?text=Hello%20JOFIT%2C%20I%20have%20an%20enquiry.">Message the JOFIT team</a></span></div>
+          <div class="hours-box">
+            <div class="hours-title">Hours currently listed online</div>
+            <div class="hours-row"><span>Monday – Wednesday</span><strong>6–9 AM · 6–9 PM</strong></div>
+            <div class="hours-row"><span>Thursday</span><strong>6–9 AM · 7–8:30 PM</strong></div>
+            <div class="hours-row"><span>Friday</span><strong>6–9 AM · 6–9 PM</strong></div>
+            <div class="hours-row"><span>Saturday</span><strong>7–9 AM · 6–8 PM</strong></div>
+            <div class="hours-row"><span>Sunday</span><strong>Closed</strong></div>
+            <p class="hours-note">Hours are based on public business listings and should be reconfirmed with JOFIT before publication.</p>
+          </div>
+          <iframe class="map-frame" title="Map showing JOFIT Gym Center in Trademore, Lugbe, Abuja" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=JOFIT%20GYM%20CENTER%2C%2067%20Imo%20Road%2C%20Trademore%2C%20Lugbe%2C%20Abuja&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">GOOD TO KNOW</div><h2>QUICK QUESTIONS.</h2></div><p>Need a little more information before your first visit? Start here, then contact the gym for the latest details.</p></div>
+        <div class="faq-list">
+          <details><summary>Where is JOFIT Gym Center located?</summary><p>JOFIT is listed at Voice of Nigeria, 67 Imo Road, Trademore Phase 2, Lugbe 900107, Abuja, Federal Capital Territory.</p></details>
+          <details><summary>How do I ask about membership?</summary><p>Use any WhatsApp enquiry link on this page or call +234 813 575 7564 to ask about membership options and current prices.</p></details>
+          <details><summary>What fitness sessions are available?</summary><p>Public feedback mentions changing workout routines, aerobics and water aerobics. Public listings also associate JOFIT with yoga and dance-related fitness. Contact the team to confirm the current timetable.</p></details>
+          <details><summary>When is the gym open?</summary><p>The hours listed on this concept are based on public business listings. Opening times can change, so confirm directly with JOFIT before travelling.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div class="footer-brand">JOFIT <span>GYM CENTER</span></div>
+      <div class="footer-copy">FITNESS. FOCUS. COMMUNITY.<br>Unofficial website concept · Not an official JOFIT website.</div>
+    </div>
+  </footer>
+
+  <a class="floating-wa" href="https://wa.me/2348135757564?text=Hello%20JOFIT%2C%20I%27d%20like%20to%20make%20an%20enquiry." aria-label="Chat with JOFIT on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.3-4.6a8.5 8.5 0 1 1 16.2-4.1Z"/><path d="M8.8 8.3c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4 0 .6.5.8 1.2 1.5 2.1 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.5 0 .4-.2 1.1-.7 1.5-.5.5-1.2.7-1.9.6-1.1-.2-2.4-.8-3.7-2-1.1-1-1.9-2.3-2.1-3.3-.2-.8 0-1.5.5-2.1Z"/></svg>
+  </a>
+
+  <script>
+    const toggle = document.getElementById("menuToggle");
+    const links = document.getElementById("navLinks");
+    toggle.addEventListener("click", () => {
+      const isOpen = links.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(isOpen));
+      toggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+    });
+    links.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      links.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "Open navigation");
+    }));
+  </script>
+</body>
+</html>
