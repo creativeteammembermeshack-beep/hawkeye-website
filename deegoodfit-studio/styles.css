@@ -448,3 +448,8 @@ img{display:block;max-width:100%}
   *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* Subtle pointer-follow accent for mouse users only. */
+.cursor-orb{position:fixed;left:0;top:0;width:13px;height:13px;border-radius:50%;background:var(--lime);mix-blend-mode:difference;pointer-events:none;z-index:1000;opacity:.72;transform:translate(-50%,-50%);transition:width .18s,height .18s,opacity .18s;}
+.cursor-orb.is-hovering{width:31px;height:31px;opacity:.95;}
+@media(pointer:coarse),(max-width:900px){.cursor-orb{display:none}}
