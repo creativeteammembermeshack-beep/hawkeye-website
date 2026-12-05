@@ -146,6 +146,8 @@
     });
   });
 
+  showExperience("strength");
+
   // One-tap starting point helper for the membership enquiry journey
   const interestSelect = $("#interest");
   const interestChoices = $$(".choice");
@@ -172,8 +174,12 @@
     if (finderResult) finderResult.textContent = interestMessages[interest] || "Let's tell the studio what you're looking for and ask about the options available.";
   };
   interestChoices.forEach((choice) => choice.addEventListener("click", () => updateInterest(choice.dataset.interest)));
-  $$("[data-interest-link]").forEach((link) => {
+  $("[data-interest-link]").forEach((link) => {
     link.addEventListener("click", () => updateInterest(link.dataset.interestLink));
+  });
+  document.addEventListener("click", (event) => {
+    const interestLink = event.target.closest("[data-interest-link]");
+    if (interestLink) updateInterest(interestLink.dataset.interestLink);
   });
   if (interestSelect) {
     interestSelect.addEventListener("change", () => {
@@ -314,7 +320,8 @@
     cursor.setAttribute("aria-hidden", "true");
     document.body.appendChild(cursor);
     window.addEventListener("pointermove", (event) => {
-      cursor.style.transform = "translate3d(" + event.clientX + "px," + event.clientY + "px,0)";
+      cursor.style.left = event.clientX + "px";
+      cursor.style.top = event.clientY + "px";
     }, { passive: true });
     $$("a,button").forEach((element) => {
       element.addEventListener("pointerenter", () => cursor.classList.add("is-hovering"));
