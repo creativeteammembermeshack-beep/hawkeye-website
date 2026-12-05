@@ -328,8 +328,9 @@ img{display:block;max-width:100%}
 .lightbox-prev{left:28px;top:50%;transform:translateY(-50%)}
 .lightbox-next{right:28px;top:50%;transform:translateY(-50%)}
 .noscript-note{padding:14px;background:var(--lime);color:var(--aubergine);font-size:12px;text-align:center}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
-.reveal.is-visible{opacity:1;transform:translateY(0)}
+.reveal{opacity:1;transform:none;transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js-enabled .reveal{opacity:0;transform:translateY(24px)}
+.js-enabled .reveal.is-visible{opacity:1;transform:translateY(0)}
 @media(max-width:1050px){
   .nav-shell{width:92%;gap:18px}.desktop-nav{gap:16px}.desktop-nav a{font-size:8px}.nav-cta{font-size:8px;padding:13px 14px}
   .story-grid,.training-top,.training-layout,.training-note,.membership .section-index,.membership-grid,.how-starts,.community-header,.community-mosaic,.community-bottom,.founder-card,.gallery-heading,.gallery-track,.gallery-disclaimer,.contact>.section-index,.contact-grid{width:90%}
