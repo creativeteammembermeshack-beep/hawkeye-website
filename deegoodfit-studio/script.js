@@ -1,5 +1,6 @@
 (() => {
   "use strict";
+  document.documentElement.classList.add("js-enabled");
 
   // Replace these only after DeeGoodFit approves the official contact details.
   const DEEGOODFIT_CONFIG = {
